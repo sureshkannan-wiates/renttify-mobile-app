@@ -1,0 +1,211 @@
+{
+  "provider_details": [
+    {
+      "providerName": "Lakshmi R",
+      "type": "assistance",
+      "subtitle": "Home Care Specialist",
+      "rating": "4.8 (80+)",
+      "location": "Navalur, Chennai",
+      "views": "655",
+      "saves": "20",
+      "contacts": "10",
+      "experience": "4+",
+      "description": "I provide professional and reliable home care services with 5+ years of experience. I am dedicated to delivering high-quality cleaning and household support with complete trust and satisfaction.",
+      "serviceAreas": "OMR, Navalur, Sholinganallur, Perungudi",
+      "about": {
+        "Age": "34 Years",
+        "Gender": "Female",
+        "Work Type": "Full Time",
+        "Languages Known": "Tamil, English",
+        "Member Since": "May 2022"
+      },
+      "shifts": [
+        {
+          "name": "Morning Shift",
+          "time": "8:00 AM — 12:00 PM"
+        },
+        {
+          "name": "Evening Shift",
+          "time": "2:00 PM — 7:00 PM"
+        }
+      ],
+      "services": [
+        {
+          "title": "Home Cleaning",
+          "desc": "Sweeping, mopping, dusting, bathroom & kitchen cleaning",
+          "price": "₹699 / day"
+        },
+        {
+          "title": "Deep Cleaning",
+          "desc": "Deep floor cleaning, wall wiping, kitchen deep clean",
+          "price": "₹2,599 /month"
+        },
+        {
+          "title": "Bathroom Cleaning",
+          "desc": "Toilet, tiles, sink, mirror deep cleaning & sanitizing",
+          "price": "₹2,599 /month"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Suresh S",
+          "date": "11 May, 2026",
+          "location": "Navalur, Chennai",
+          "rating": 5,
+          "comment": "Lakshmi was excellent and did a very thorough job with the basic home cleaning. She was polite and professional throughout. The only reason for 4 stars instead of 5 is that she was about 15 minutes late due to traffic in Navalur. Otherwise, highly recommended!"
+        },
+        {
+          "name": "Ramesh K",
+          "date": "10 May, 2026",
+          "location": "Navalur, Chennai",
+          "rating": 4,
+          "comment": "Very happy with the service. Prompt and neat."
+        }
+      ],
+      "gallery": [
+        "assets/images/featuredRentals.png",
+        "assets/images/featuredRentals1.png",
+        "assets/images/trendingServices.png",
+        "assets/images/popularcategories.png",
+        "assets/images/popularcategories1.png",
+        "assets/images/popularcategories2.png"
+      ]
+    },
+    {
+      "providerName": "Devi J",
+      "type": "assistance",
+      "subtitle": "Professional Cleaning Expert",
+      "rating": "4.8 (80+)",
+      "location": "Navalur, Chennai",
+      "views": "710",
+      "saves": "35",
+      "contacts": "12",
+      "experience": "5+",
+      "description": "Offering professional home cleaning, deep kitchen cleaning, and maid services. I take pride in providing reliable and spotless cleaning services.",
+      "serviceAreas": "Navalur, Chennai",
+      "about": {
+        "Age": "29 Years",
+        "Gender": "Female",
+        "Work Type": "Part Time",
+        "Languages Known": "Tamil, Telugu",
+        "Member Since": "Nov 2023"
+      },
+      "shifts": [
+        {
+          "name": "Morning Shift",
+          "time": "7:00 AM — 11:00 AM"
+        }
+      ],
+      "services": [
+        {
+          "title": "Home Cleaning",
+          "desc": "Regular home dusting, floor sweep and mop",
+          "price": "₹599 / day"
+        },
+        {
+          "title": "Kitchen Deep Cleaning",
+          "desc": "Oil stain removal, chimney and cabinet cleaning",
+          "price": "₹1,999 /month"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Anand P",
+          "date": "02 June, 2026",
+          "location": "Navalur, Chennai",
+          "rating": 5,
+          "comment": "Devi is extremely efficient and leaves the house sparkling clean every single time."
+        }
+      ],
+      "gallery": [
+        "assets/images/featuredRentals.png",
+        "assets/images/trendingServices1.png",
+        "assets/images/popularcategories.png"
+      ]
+    },
+    {
+      "providerName": "Modern Sofa for Rent",
+      "type": "rentals",
+      "subtitle": "Premium living room furniture",
+      "rating": "4.8 (100+)",
+      "location": "Navalur, Chennai",
+      "views": "2.0k",
+      "saves": "1.0k",
+      "contacts": "10",
+      "experience": "New Condition",
+      "description": "Stunning modern 3-seater fabric sofa in premium grey color. Highly comfortable, cushioned seats, perfect for families and office reception spaces.",
+      "serviceAreas": "Navalur, Sholinganallur, Karapakkam",
+      "about": {
+        "Brand": "Urban Ladder",
+        "Material": "Fabric & Wood",
+        "Capacity": "3 Seater",
+        "Condition": "Like New",
+        "Min Rental": "1 Month"
+      },
+      "shifts": [],
+      "services": [],
+      "reviews": [
+        {
+          "name": "Karthik R",
+          "date": "14 May, 2026",
+          "location": "Navalur, Chennai",
+          "rating": 5,
+          "comment": "The sofa was delivered in clean, sanitized condition. Very comfortable!"
+        }
+      ],
+      "gallery": [
+        "assets/images/featuredRentals.png",
+        "assets/images/carousel.png",
+        "assets/images/popularcategories2.png"
+      ],
+      "rentalPrices": [
+        {"duration": "1 Month", "price": "₹ 1,500"},
+        {"duration": "2 Months", "price": "₹ 1,450"},
+        {"duration": "3 Months", "price": "₹ 1,400"},
+        {"duration": "4 Months", "price": "₹ 999"}
+      ]
+    },
+    {
+      "providerName": "Queen Size Bed for Rent",
+      "type": "rentals",
+      "subtitle": "Comfortable bedroom furniture",
+      "rating": "4.7 (80+)",
+      "location": "Porur, Chennai",
+      "views": "1.8k",
+      "saves": "950",
+      "contacts": "8",
+      "experience": "Excellent Condition",
+      "description": "High-quality engineered wood queen size bed with comfortable spring mattress. Easy assembly and elegant design to match your bedroom.",
+      "serviceAreas": "Porur, Ramapuram, Valasaravakkam",
+      "about": {
+        "Brand": "Wakefit",
+        "Material": "Engineered Wood",
+        "Size": "Queen Size",
+        "Includes": "Bed & Mattress",
+        "Min Rental": "1 Month"
+      },
+      "shifts": [],
+      "services": [],
+      "reviews": [
+        {
+          "name": "Vignesh S",
+          "date": "20 May, 2026",
+          "location": "Porur, Chennai",
+          "rating": 4,
+          "comment": "Sturdy bed frame, mattress is very comfortable. Delivery was quick."
+        }
+      ],
+      "gallery": [
+        "assets/images/featuredRentals1.png",
+        "assets/images/popularcategories.png",
+        "assets/images/popularcategories1.png"
+      ],
+      "rentalPrices": [
+        {"duration": "1 Month", "price": "₹ 1,200"},
+        {"duration": "2 Months", "price": "₹ 1,100"},
+        {"duration": "3 Months", "price": "₹ 1,000"},
+        {"duration": "4 Months", "price": "₹ 899"}
+      ]
+    }
+  ]
+}

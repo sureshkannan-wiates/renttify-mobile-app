@@ -1,0 +1,23 @@
+{
+  "@@locale": "en",
+  "appTitle": "Renttify",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "welcomeMessage": "Welcome to Renttify, your modern renting partner!",
+  "@welcomeMessage": {
+    "description": "Greeting message on home page"
+  },
+  "networkError": "Network Error",
+  "@networkError": {
+    "description": "Title for network error states"
+  },
+  "unableToConnect": "Unable to connect. Please check your internet connection and try again.",
+  "@unableToConnect": {
+    "description": "Detailed explanation of network error"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Button text to retry a failed operation"
+  }
+}

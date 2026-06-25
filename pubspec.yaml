@@ -1,0 +1,94 @@
+name: renttify
+description: "Renttify — A modern renting application."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.6
+  google_fonts: ^8.1.0
+  flutter_svg: ^2.0.10+1
+  image_picker: ^1.1.2
+  carousel_slider: ^5.0.0
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.3.0
+
+  # Network
+  dio: ^5.7.0
+  connectivity_plus: ^6.1.0
+
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+
+  # Models
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Environment
+  envied: ^0.5.4+1
+
+  # Logging
+  logging: ^1.3.0
+
+  # In-App Updates
+  upgrader: ^11.3.1
+
+  # App Info
+  package_info_plus: ^8.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  custom_lint: ^0.6.4
+  riverpod_lint: ^2.3.10
+
+  # Code Generation
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.4.0
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  envied_generator: ^0.5.4+1
+
+  # Testing
+  mocktail: ^1.0.4
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/renttify_logo.png"
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/audio/
+    - assets/json/
+
+  fonts:
+    - family: Satoshi
+      fonts:
+        - asset: assets/fonts/Satoshi_Complete/Fonts/TTF/Satoshi-Variable.ttf
+        - asset: assets/fonts/Satoshi_Complete/Fonts/TTF/Satoshi-VariableItalic.ttf
+          style: italic
+

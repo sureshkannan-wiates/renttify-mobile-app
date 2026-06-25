@@ -1,0 +1,42 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "inputs": [
+        {
+            "id": "option",
+            "type": "pickString",
+            "description": "buildMode",
+            "options": [
+                "debug",
+                "profile",
+                "release"
+            ],
+        },
+    ],
+ 
+    "configurations": [
+    
+        {
+            "name": "staging ${input:option}",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "${input:option}",
+            "args": [
+                "--dart-define",
+                "ENV_PATH=env/staging.env",
+            ],
+        },
+        {
+            "name": "production ${input:option}",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "${input:option}",
+            "args": [
+                "--dart-define",
+                "ENV_PATH=env/production.env",
+            ],
+        },
+    ]
+}
